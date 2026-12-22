@@ -1,0 +1,1 @@
+var m=document.getElementById("menu"),n=document.getElementById("nav");m.addEventListener("click",function(){var o=n.classList.toggle("open");m.setAttribute("aria-expanded",o)});document.getElementById("yr").textContent=new Date().getFullYear();
